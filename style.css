@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: black;
+}
+
+body{
+   
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Blueish gradient + black hole image */
+    background-image:
+        url("https://4kwallpapers.com/images/wallpapers/gargantua-black-3840x2160-9659.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+.main{
+   margin-top: 120px;
+    height: 550px;
+    width:400px ;
+    background: rgba(255, 255, 255, 0.2);
+backdrop-filter: blur(18px);
+
+    border-radius: 20px;
+    box-shadow: 5px 5px 30px grey;
+}
+
+.screen{
+    height: 109px;
+    width: 296px;
+   color: rgb(250, 8, 157);
+    margin-left: 50px;
+    margin-top: 50px;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 35px;
+    background-color: white;
+}
+
+.buttons{
+      display: grid;
+    grid-template-columns: 100px 100px 100px;
+    align-content: center;
+  margin-left: 50px;
+ 
+  padding-bottom: 50px;
+ gap: 10px;
+}
+
+button{
+    background-color: rgb(245, 245, 239);
+    padding: 5px;
+    margin-top: 30px;
+    font-size: larger;
+    
+    border-radius: 10px;
+    color: black;
+}
+
+button:hover{
+     transition: all;
+    transform: scale(1.16);
+    border: 3px solid rgb(244, 7, 7);
+  
+}
+
+#reset{
+    padding-left: 50px;
+    padding-bottom: 80px;
+}
+
+
+.di{
+    height: 130px;
+    width: 300px;
+   
+    margin-left: 50px;
+}
+
+#don{
+    color: rgb(250, 8, 157);
+    text-align: center;
+    font-size: 22px;
+}
+
+@media (max-width: 300px) {
+
+    body {
+        padding: 8px;
+        align-items: flex-start;
+    }
+
+    /* Glass card */
+    .glass-card {
+        width: 95%;
+        min-height: auto;
+        padding: 12px;
+        border-radius: 14px;
+    }
+
+    /* Time / Date display box */
+    .display,
+    .time-box {
+        font-size: 13px;
+        padding: 8px;
+        margin-bottom: 10px;
+    }
+
+    /* Buttons container */
+    .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    /* Buttons */
+    button {
+        font-size: 11px;
+        padding: 6px 10px;
+        border-radius: 8px;
+        min-width: 70px;
+    }
+
+    /* Footer name */
+    .footer,
+    .developer {
+        font-size: 10px;
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    /* Extra timestamp below name */
+    .footer-time {
+        font-size: 9px;
+    }
+}
+
+
+
+
